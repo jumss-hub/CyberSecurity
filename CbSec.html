@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CyberSafe — Know Your Data</title>
+  <meta name="description" content="CyberSafe: Learn how websites and apps use your data. Practical tips and clear guidance for protecting your privacy." />
+  <link rel="stylesheet" href="CBSec.css" />
+</head>
+<body>
+  <!-- Accessible skip link -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="site-header" role="banner">
+    <div class="wrap header-inner">
+      <div class="brand" aria-hidden="true">
+        <span class="logo-dot"></span>
+        <strong>CyberSafe</strong>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#journey">Data Journey</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#tips">Tips</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeBtn" class="icon-btn" aria-pressed="false" aria-label="Toggle theme">🌓</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="main">
+    <section class="hero" aria-label="Intro">
+      <video class="hero-video" muted playsinline poster="assets/hero-poster.jpg" crossorigin="anonymous">
+        <source src="assets/hero-loop.mp4" type="video/mp4" />
+      </video>
+
+      <!-- particle canvas -->
+      <canvas id="particles" aria-hidden="true"></canvas>
+
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <h1 class="reveal-up">Your Data. Understood.</h1>
+          <p class="lead reveal-up-delay">
+            Learn where your data goes, how it’s used, and concrete steps to protect it.
+          </p>
+          <div class="hero-ctas reveal-up-delay-2">
+            <a class="btn primary" href="#journey">Explore the Journey</a>
+            <a class="btn ghost" href="#tips">Get Quick Tips</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal-fade">
+          <div class="card-head">
+            <strong>Privacy Score</strong>
+            <span class="score">72%</span>
+          </div>
+          <p class="small">A quick guide — personalize settings to improve your score.</p>
+          <ul class="mini-list">
+            <li>Cookies: review</li>
+            <li>2FA: enabled</li>
+            <li>App perms: 3 apps</li>
+          </ul>
+          <a class="btn small" href="#tips">Improve Score</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section split">
+      <div class="wrap split-inner">
+        <div class="split-text reveal-left">
+          <h2>Why understanding data usage matters</h2>
+          <p>Data moves constantly — from your device, through services, to third parties. When you know the path and purpose, you can choose which gates to open or close.</p>
+          <p class="muted">We translate privacy jargon into plain steps so everyone can protect their digital life.</p>
+        </div>
+        <div class="split-media reveal-right">
+          <div class="split-media reveal-right">
+  <img src="c2fe715f-66a6-45a1-b061-83f617dacf2e.png" alt="Cybersecurity visualization showing data flow protection" loading="lazy" />
+</div>
+
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- DATA JOURNEY -->
+    <section id="journey" class="section journey">
+      <div class="wrap">
+        <h2 class="reveal-up">The Data Journey</h2>
+        <p class="muted reveal-up">Follow how a piece of data can travel after you click a button.</p>
+
+        <div class="timeline" tabindex="0" role="region" aria-label="Horizontal timeline of data flow">
+          <div class="timeline-track">
+            <article class="step card small reveal-slide" data-step="1">
+              <div class="step-num">1</div>
+              <h3>Local Device</h3>
+              <p>Data generated on your device — inputs, location, usage.</p>
+            </article>
+
+            <article class="step card small reveal-slide" data-step="2">
+              <div class="step-num">2</div>
+              <h3>Primary Service</h3>
+              <p>The app or website stores and processes the data.</p>
+            </article>
+
+            <article class="step card small reveal-slide" data-step="3">
+              <div class="step-num">3</div>
+              <h3>Analytics & Ads</h3>
+              <p>Aggregated signals are shared for analytics and targeted content.</p>
+            </article>
+
+            <article class="step card small reveal-slide" data-step="4">
+              <div class="step-num">4</div>
+              <h3>Third Parties</h3>
+              <p>External partners may receive identifiers or hashed data.</p>
+            </article>
+
+            <article class="step card small reveal-slide" data-step="5">
+              <div class="step-num">5</div>
+              <h3>Long Term Storage</h3>
+              <p>Backups and logs may keep historical records—retain policies matter.</p>
+            </article>
+          </div>
+        </div>
+
+        <p class="muted caption">Tip: hover or focus a step to see details. Use left/right arrows to scroll.</p>
+      </div>
+    </section>
+
+    <!-- 🔹 CYBER GALLERY CAROUSEL (NEW) -->
+    <section id="gallery" class="gallery-section reveal-up">
+      <h2 class="section-title">Cyber Awareness Gallery</h2>
+      <div class="carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=800&q=80" alt="Protect your data"></div>
+          <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Secure networks"></div>
+          <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80" alt="Password protection"></div>
+          <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=800&q=80" alt="Safe browsing"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIPS GRID -->
+    <section id="tips" class="section tips">
+      <div class="wrap">
+        <h2 class="reveal-up">Practical Steps You Can Take</h2>
+        <div class="grid">
+          <article class="tip card reveal-pop">
+            <h3>Unique Passwords</h3>
+            <p>Use a password manager and avoid reuse to limit breach impact.</p>
+          </article>
+          <article class="tip card reveal-pop">
+            <h3>Two-Factor Authenticator</h3>
+            <p>Prefer authenticator apps or hardware keys over SMS when possible.</p>
+          </article>
+          <article class="tip card reveal-pop">
+            <h3>Review App Permissions</h3>
+            <p>Revoke access you don't need — camera, mic, contacts often aren't required.</p>
+          </article>
+          <article class="tip card reveal-pop">
+            <h3>Privacy Settings</h3>
+            <p>Adjust tracking and ad preferences in account settings and browser controls.</p>
+          </article>
+          <article class="tip card reveal-pop">
+            <h3>Use HTTPS</h3>
+            <p>Check for secure connections (lock icon) and prefer sites with strong TLS.</p>
+          </article>
+          <article class="tip card reveal-pop">
+            <h3>Stay Updated</h3>
+            <p>Install updates promptly — they fix security flaws attackers exploit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="section cta-banner">
+      <div class="wrap">
+        <h2 class="reveal-up">Make Privacy a Habit</h2>
+        <p class="muted reveal-up">Small actions daily build meaningful protection over time.</p>
+        <a href="#contact" class="btn primary reveal-up-2">Join our newsletter</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <h2 class="reveal-up">Get in Touch / Report an Issue</h2>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="glass card reveal-fade" autocomplete="on" aria-label="Contact form">
+            <label>
+              <span class="sr-only">Name</span>
+              <input name="name" type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              <span class="sr-only">Email</span>
+              <input name="email" type="email" placeholder="Email address" required />
+            </label>
+            <label>
+              <span class="sr-only">Message</span>
+              <textarea name="message" placeholder="How can we help?" rows="5" required></textarea>
+            </label>
+            <div class="form-row">
+              <button type="submit" class="btn primary">Send Securely</button>
+              <button type="button" id="exampleBtn" class="btn ghost">Privacy Tips</button>
+            </div>
+            <p class="muted small">We do not store or share your contact without consent.</p>
+          </form>
+
+          <aside class="info card reveal-right">
+            <h3>Why we ask</h3>
+            <p>Messages help us improve resources and respond to possible privacy incidents. If you report a breach, include non-sensitive details only.</p>
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#" class="link">How to check permissions</a></li>
+              <li><a href="#" class="link">Choose a password manager</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>&copy; <span id="year"></span> CyberSafe</div>
+        <div class="foot-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="CBSec.js" defer></script>
+</body>
+</html>
